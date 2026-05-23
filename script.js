@@ -519,6 +519,13 @@ function slectedTheme(ele, theme) {
 }
 
 const scrollUp = document.getElementById("scrollTop");
+let progressLine = document.querySelector(".progressLine");
+let height =  document.documentElement.scrollHeight - document.documentElement.clientHeight - 27;
+
+window.addEventListener("scroll", () => {
+  let scrollTop = document.documentElement.scrollTop;
+  progressLine.style.width = `${(scrollTop / height) * 100}%`;
+});
 
 window.onscroll = function () {
   this.scrollY >= 200
