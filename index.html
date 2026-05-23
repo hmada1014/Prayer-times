@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>مواقيت الصلاة</title>
+    <link
+      rel="stylesheet"
+      href="style.css"
+    />
+  </head>
+  <body>
+    <div class="container">
+      <!-- ==================== الرأس ==================== -->
+      <header>
+        <h1>⏰ مواقيت الصلاة</h1>
+        <p class="subtitle">أوقات الصلوات الخمس في مدينتك</p>
+      </header>
+
+      <!-- ==================== قسم التاريخ ==================== -->
+      <section class="date-section">
+        <div class="date-container">
+          <div class="date-item">
+            <span for="hijriDate">التاريخ الهجري</span>
+            <div class="date-value" id="hijriDate_Format">06/12/1447</div>
+            <div class="date-value" id="hijriDate">السبت ذوالحجة</div>
+          </div>
+          <div class="date-item">
+            <span>الوقت الحالي</span>
+            <div class="date-value" id="currentTime">03:09:58 AM</div>
+          </div>
+          <div class="date-item">
+            <span for="gregorianDate_Format">التاريخ الميلادي</span>
+            <div class="date-value" id="gregorianDate_Format">23/05/2026</div>
+            <div class="date-value" id="gregorianDate">Saturday May</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== قسم اختيار المدينة ==================== -->
+      <section class="city-section">
+        <label class="city-label" for="citySelect">اختر المدينة:</label>
+        <select id="citySelect" class="city-selector"></select>
+      </section>
+      <!-- ==================== شبكة أوقات الصلاة ==================== -->
+      <section class="prayers-grid" id="prayersGrid"></section>
+
+      <!-- ==================== معلومات إضافية ==================== -->
+      <section class="info-section">
+        <h2>معلومات إضافية</h2>
+        <div class="info-grid">
+          <!-- <div class="info-item">
+            <div class="info-item-label">قبلة المسجد</div>
+            <div class="info-item-value">شمال شرقي 45°</div>
+          </div> -->
+        </div>
+      </section>
+
+      <!-- ==================== قسم التذكير ==================== -->
+      <section class="reminder-section">
+        <h2>🔔 تنبيهات الصلاة</h2>
+        <p style="margin-bottom: 16px; opacity: 0.9">
+          فعل التنبيهات لتذكرك بأوقات الصلاة
+        </p>
+        <button class="reminder-button">تفعيل التنبيهات</button>
+      </section>
+
+      <!-- ==================== التذييل ==================== -->
+      <footer>
+        <section class="theme-section">
+          <span class="title">اختار الثيم</span>
+          <button onclick="slectedTheme(this,'default')" class="theme default" data-theme="">1</button>
+          <button onclick="slectedTheme(this,'dark')" class="theme dark" data-theme="dark">2</button>
+          <button onclick="slectedTheme(this,'dark2')" class="theme dark2" data-theme="dark2">3</button>
+          <button onclick="slectedTheme(this,'blue')" class="theme blue" data-theme="blue">4</button>
+          <button onclick="slectedTheme(this, 'purple')" class="theme purple" data-theme="purple">5</button>
+          <button onclick="slectedTheme(this, 'red')" class="theme red" data-theme="red">6</button>
+        </section>
+        <p>&copy; 2026 تطبيق مواقيت الصلاة | جميع الحقوق محفوظة</p>
+      </footer>
+    </div>
+
+    <button class="btnUp" id="scrollTop">^</button>
+    <script src="https://cdn.jsdelivr.net/npm/axios/dist/axios.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
